@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore Tiki history, tropical cocktail recipes, and home bar products with MO'S MOJO.">
+  <title>MO'S MOJO | Tiki History, Cocktails & Rum</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inika:wght@400;700&family=Seaweed+Script&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+ 
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="wrapper site-nav">
+      <a class="site-logo" href="#main-content">MO'S MOJO</a>
+      <nav aria-label="Main navigation">
+        <ul class="site-nav__list">
+          <li><a class="site-nav__link" aria-current="page" href="#main-content">Home</a></li>
+          <li><a class="site-nav__link" href="#history">History</a></li>
+          <li><a class="site-nav__link" href="#cocktails">Cocktails</a></li>
+          <li><a class="site-nav__link" href="#products">Products</a></li>
+          <li><a class="site-nav__link" href="#game">Contest</a></li>
+          <li><a class="site-nav__link" href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" type="button" aria-pressed="false" aria-label="Switch to dark mode">
+        <span class="theme-toggle__icon" aria-hidden="true">☾</span>
+        <span class="theme-toggle__text">Dark mode</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero section">
+      <div class="hero-pattern" aria-hidden="true"></div>
+      <div class="wrapper hero__inner">
+        <p class="eyebrow">Rum • Cocktails • Culture</p>
+        <p class="hero__script" aria-hidden="true">Escape to the islands</p>
+        <h1>Discover the World of Tiki</h1>
+        <p>Learn about Tiki history, explore tropical cocktail recipes, and discover products for making drinks at home.</p>
+        <a class="button" href="#history">Explore Tiki History</a>
+      </div>
+    </section>
+
+    <div class="tiki-divider" aria-hidden="true"><span>◆</span><span>◆</span><span>◆</span></div>
+
+    <section class="section section--history" id="history">
+      <div class="wrapper split-layout">
+        <div class="flow">
+          <svg class="section-icon" viewBox="0 0 64 64" role="img" aria-labelledby="history-icon-title">
+            <title id="history-icon-title">Palm tree icon</title>
+            <path d="M31 57c1-14 2-25 1-35M31 22C24 12 15 10 8 13c8 1 14 5 18 12M33 22c7-10 16-12 23-9-8 1-14 5-18 12M32 21c-1-10 4-16 10-19-2 7-2 13 1 19M31 21C27 12 20 7 13 7c6 4 10 9 12 16" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <p class="eyebrow">Tiki History</p>
+          <h2>More Than a Tropical Drink</h2>
+          <p>Tiki culture in the United States began taking shape in the 1930s through restaurants that combined elaborate rum cocktails, tropical decor, music, and escapist storytelling. The style expanded after World War II and became especially popular during the 1950s and 1960s.</p>
+          <p>Although its popularity later declined, bartenders, collectors, artists, and enthusiasts continued preserving classic recipes and design. Today's revival celebrates the creativity of the cocktail tradition while also examining the complicated history of how American Tiki borrowed from Pacific cultures.</p>
+          <a class="button button--secondary" href="#cocktails">Explore Cocktails</a>
+        </div>
+        <picture>
+          <source type="image/webp" srcset="Images/tiki-history-statues-480.webp 480w, Images/tiki-history-statues-800.webp 800w, Images/tiki-history-statues-1000.webp 1000w" sizes="(min-width: 46rem) 45vw, calc(100vw - 2rem)">
+          <img class="media-image" src="Images/tiki-history-statues-800.webp" width="1000" height="667" alt="Carved tiki statues surrounded by palm trees" loading="lazy" decoding="async">
+        </picture>
+      </div>
+
+      <div class="wrapper video-section">
+        <div class="flow">
+          <p class="eyebrow">Tiki Media</p>
+          <h3>Learn More About Tiki</h3>
+          <div class="video-container">
+            <iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/Xp7zihWYMwA" title="Video about the history of Tiki culture" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+          </div>
+          <p>If the video does not load, <a href="https://www.youtube.com/watch?v=Xp7zihWYMwA">watch the video directly on YouTube.</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--cocktails" id="cocktails">
+      <div class="wrapper flow">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Cocktails & Recipes</p>
+            <h2>Featured Cocktails</h2>
+            <p class="section-intro">Choose a cocktail to display its complete recipe without leaving the page.</p>
+          </div>
+        </div>
+
+        <div class="recipe-selector" role="group" aria-label="Choose a cocktail recipe">
+          <button class="recipe-control is-active" type="button" data-recipe="mai-tai" aria-pressed="true">Mai Tai</button>
+          <button class="recipe-control" type="button" data-recipe="jungle-bird" aria-pressed="false">Jungle Bird</button>
+          <button class="recipe-control" type="button" data-recipe="painkiller" aria-pressed="false">Painkiller</button>
+          <button class="recipe-control" type="button" data-recipe="zombie" aria-pressed="false">Zombie</button>
+        </div>
+
+        <article class="featured-recipe" aria-live="polite">
+          <img id="recipe-image" class="featured-recipe__image" src="Images/mai-tai-cocktail-feature-800.jpg" width="1200" height="1800" alt="Mai Tai cocktail garnished with pineapple and citrus">
+          <div class="featured-recipe__content flow">
+            <p class="eyebrow" id="recipe-kicker">Maitai</p>
+            <h3 id="recipe-name">Mai Tai</h3>
+            <p id="recipe-description">A bright rum classic with fresh lime, orange curaçao, and almond-rich orgeat.</p>
+            <p><strong>Prep:</strong> <span id="recipe-prep">5 minutes</span> &nbsp; <strong>Serves:</strong> 1</p>
+            <div class="recipe-details-grid">
+              <div>
+                <h4>Ingredients</h4>
+                <ul id="recipe-ingredients" class="ingredient-list"></ul>
+              </div>
+              <div>
+                <h4>Instructions</h4>
+                <ol id="recipe-instructions" class="instruction-list"></ol>
+              </div>
+            </div>
+            <p class="recipe-note" id="recipe-tip"></p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <div class="tiki-divider tiki-divider--dark" aria-hidden="true"><span>◆</span><span>◆</span><span>◆</span></div>
+
+    <section class="section section--products" id="products">
+      <div class="wrapper flow">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Build Your Bar</p>
+            <h2>Home Tiki Bar Essentials</h2>
+            <p class="section-intro">Select a product to view its details. One product is displayed at a time.</p>
+          </div>
+        </div>
+
+        <div class="product-selector" role="group" aria-label="Choose a product">
+          <button class="product-control is-active" type="button" data-product="rum" aria-pressed="true">Tropical Rum</button>
+          <button class="product-control" type="button" data-product="syrup" aria-pressed="false">Cocktail Syrup</button>
+          <button class="product-control" type="button" data-product="bitters" aria-pressed="false">Tropical Bitters</button>
+        </div>
+
+        <article class="product-display" aria-live="polite">
+          <img id="product-image" class="product-display__image" src="Images/Rum-600.jpg" width="600" height="600" alt="Bottle of tropical rum">
+          <div class="flow">
+            <p class="eyebrow">Featured Product</p>
+            <h3 id="product-name">Tropical Rum</h3>
+            <p id="product-description">A flavorful aged rum that gives classic and modern tropical cocktails their rich foundation.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section--game" id="game">
+      <div class="wrapper game-layout">
+        <div class="flow">
+          <p class="eyebrow">Lucky Tiki</p>
+          <h2>Guess the Tiki Number</h2>
+          <p>Choose a whole number from 1 through 10. If your guess matches the randomly generated Tiki number, you win.</p>
+        </div>
+        <div class="game-panel">
+          <label for="guess">Your guess (1–10)</label>
+          <input id="guess" type="number" min="1" max="10" step="1" inputmode="numeric">
+          <button class="button" id="play-game" type="button">Try Your Luck</button>
+          <p class="field-error" id="guess-error" aria-live="polite"></p>
+          <div class="game-result" id="game-result" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--contact" id="contact">
+      <div class="wrapper contact-layout">
+        <div class="flow">
+          <p class="eyebrow">Contact</p>
+          <h2>Get in Touch</h2>
+          <p>Have a favorite tiki drink, bar, or piece of history to share? Send a message and keep the conversation going.</p>
+        </div>
+
+        <form class="form" id="contact-form" novalidate>
+          <p class="form-instructions">Fields marked with * are required. Your selected contact method determines whether email or phone is required.</p>
+
+          <div class="form-field">
+            <label for="full-name">Full Name *</label>
+            <input id="full-name" name="fullName" type="text" autocomplete="name" aria-describedby="full-name-error">
+            <p class="field-error" id="full-name-error" aria-live="polite"></p>
+          </div>
+
+          <fieldset class="form-field contact-preference">
+            <legend>Preferred Contact Method *</legend>
+            <div class="radio-options">
+              <label><input type="radio" name="contactPreference" value="email" checked> Email</label>
+              <label><input type="radio" name="contactPreference" value="phone"> Phone</label>
+            </div>
+            <p class="field-error" id="contact-preference-error" aria-live="polite"></p>
+          </fieldset>
+
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" aria-describedby="email-requirement email-error">
+              <p class="field-hint" id="email-requirement">Required when Email is selected.</p>
+              <p class="field-error" id="email-error" aria-live="polite"></p>
+            </div>
+
+            <div class="form-field">
+              <label for="phone">Phone</label>
+              <input id="phone" name="phone" type="tel" autocomplete="tel" aria-describedby="phone-requirement phone-error">
+              <p class="field-hint" id="phone-requirement">Optional unless Phone is selected.</p>
+              <p class="field-error" id="phone-error" aria-live="polite"></p>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label for="comments">Comments *</label>
+            <textarea id="comments" name="comments" rows="5" aria-describedby="comments-error"></textarea>
+            <p class="field-error" id="comments-error" aria-live="polite"></p>
+          </div>
+
+          <button class="button" type="submit">Send Message</button>
+          <div class="form-success" id="form-success" tabindex="-1" aria-live="polite"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrapper footer-layout">
+      <p><strong>MO'S MOJO</strong></p>
+      <p>Rum • Cocktails • Culture</p>
+    </div>
+  </footer>
+</body>
+</html>
